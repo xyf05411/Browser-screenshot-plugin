@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build
+dist/
+build/
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
+
+# Env
+.env
+.env.local

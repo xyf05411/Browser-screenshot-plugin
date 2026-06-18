@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Screenshot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📸 Web Screenshot</h1>
+      <p class="subtitle">网页截图工具</p>
+    </div>
+
+    <div class="actions">
+      <button id="capture-visible" class="btn btn-primary">
+        <span class="icon">🖼️</span>
+        <span class="label">截取可见区域</span>
+        <span class="hint">Capture visible area</span>
+      </button>
+
+      <button id="capture-full" class="btn btn-secondary">
+        <span class="icon">📜</span>
+        <span class="label">截取完整页面</span>
+        <span class="hint">Capture full page</span>
+      </button>
+
+      <button id="capture-selection" class="btn btn-outline">
+        <span class="icon">✂️</span>
+        <span class="label">选区截图</span>
+        <span class="hint">Select & capture area</span>
+      </button>
+    </div>
+
+    <div class="status" id="status">
+      <span id="status-text">就绪 / Ready</span>
+      <div id="progress-bar" class="progress-bar hidden">
+        <div class="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <label class="format-label">
+        格式:
+        <select id="format-select">
+          <option value="png" selected>PNG</option>
+          <option value="jpeg">JPEG</option>
+        </select>
+      </label>
+      <span class="version">v1.0.0</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
